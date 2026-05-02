@@ -17,7 +17,6 @@ function App() {
 
   function handleAddProject (e){
     e.preventDefault();
-    if (!newTitle.trim()) return;
 
     const newProject = {
       id: projects.length + 1,

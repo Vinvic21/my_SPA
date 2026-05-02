@@ -1,16 +1,68 @@
-# React + Vite
+# My SPA
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React single-page application built with Vite for managing and searching project entries.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This app lets users:
+- View a list of existing projects
+- Add a new project with a title and description
+- Search projects by title in real time
 
-## React Compiler
+The UI is implemented using React components and state hooks.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+- Add a new project via form submission
+- Search and filter project list instantly
+- Display project title and description
+- Built with React 19 and Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Structure
+
+- `src/App.jsx` — main app and state management
+- `src/Components/AddProjectForm.jsx` — form for adding new projects
+- `src/Components/SearchForm.jsx` — search input and filtered list
+- `src/Components/ProjectItem.jsx` — single project display
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 18+ or compatible version
+- npm
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL provided by Vite to view the app.
+
+### Build for production
+
+```bash
+npm run build
+```
+
+### Preview production build
+
+```bash
+npm run preview
+```
+
+## Notes
+
+- The app stores data in React state only, so all added projects are reset after a page refresh.
+- Search is case-insensitive and filters by project title.
+
+## License
+
+This project is provided as-is for learning and demonstration purposes.

@@ -10,12 +10,14 @@ function AddProjectForm({ newTitle, setNewTitle, newDescription, setNewDescripti
           type="text"
           value={newTitle}
           onChange={(e) => setNewTitle(e.target.value)}
+          required
         />
 
         <label>Description</label>
         <textarea
           value={newDescription}
           onChange={(e) => setNewDescription(e.target.value)}
+          required
         />
 
         <button type="submit">Add</button>
