@@ -71,7 +71,6 @@ h3 {
   align-self: center;
 }
 
-.addproject input[type="text"],
 .addproject textarea {
   width: 100%;
   padding: 10px 12px;
@@ -83,20 +82,24 @@ h3 {
   outline: none;
   font-family: inherit;
   transition: border-color 0.15s;
-}
-
-.addproject input[type="text"]:focus,
-.addproject textarea:focus {
-  border-color: #1565a8;
-}
-
-.addproject textarea {
+  overflow: hidden;
+  scroll-behavior: smooth;
   resize: vertical;
   min-height: 80px;
   line-height: 1.5;
-}
 
-.addproject button[type="submit"] {
+}
+.addproject input{
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  color: #000;
+  background: #fff;
+  border: 1.5px solid #555;
+  border-radius: 6px;
+
+}
+.addproject button {
   width: 100%;
   padding: 10px;
   font-size: 18px;
@@ -110,7 +113,7 @@ h3 {
   margin-top: 4px;
 }
 
-.addproject button[type="submit"]:hover {
+.addproject button:hover {
   background: rgb(17, 82, 122);
 }
 
@@ -144,6 +147,7 @@ h3 {
   padding: 20px;
   border-radius: 6px;
   background-color: antiquewhite;
+  
 }
 .error{
   color: red;
@@ -151,4 +155,10 @@ h3 {
 .filter{
   min-height: 200px;
   width: 100%;
+}
+.link{
+  color: #1565a8;
+}
+.link:hover{
+  color: blue;
 }

@@ -6,13 +6,13 @@ import SearchForm from "./Components/SearchForm";
 
 function App() {
   const [projects, setProjects] = useState([
-    { id: 1, title: "Vistors Managemnt System", description: "Tracks the number of visitors and time spent by the visitors" },
-    { id: 2, title: "Car hire system", description: "Tracks the available cars and the cars that are out for rent" },
-    { id: 3, title: "E-bookshop system", description: "Enables customers to view the available books and also buy or book the books" },
-  ]);
+    { id: 1, title: "Wordly", description: "Enables you to search any word for its meaning", link: "https://wordly-sigma.vercel.app/" },
+    { id: 2, title: "Food Menu", description: "Allows you to search for the different types of food categories", link:"https://food-menu-silk-seven.vercel.app/"},
+    { id: 3, title: "Fon City Tickets", description: "Page where you can get your ticket fo an event", link: "https://login-page-swart-psi.vercel.app/"},
+  ])
 
   const [newTitle, setNewTitle] = useState("");
-  const [newDescription, setNewDescription] = useState("");
+  const [newDescription, setNewDescription] = useState("")
   const [search, setSearch] = useState("");
 
   function handleAddProject (e){
@@ -22,16 +22,16 @@ function App() {
       id: projects.length + 1,
       title: newTitle,
       description: newDescription,
-    };
+    }
 
-    setProjects([...projects, newProject]);
+    setProjects([newProject, ...projects])
     setNewTitle("");
-    setNewDescription("");
-  };
+    setNewDescription("")
+  }
 
   const filteredProjects = projects.filter((project) =>
     project.title.toLowerCase().includes(search.toLowerCase())
-  );
+  )
 
   return (
     <div className="app">
@@ -55,7 +55,7 @@ function App() {
         />
       </main>
     </div>
-  );
+  )
 }
 
-export default App;
+export default App

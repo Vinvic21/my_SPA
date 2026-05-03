@@ -20,7 +20,7 @@ function SearchForm({ search, setSearch, filteredProjects }) {
         )))}
       </div>
     </section>
-  );
+  )
 }
 
 export default SearchForm;

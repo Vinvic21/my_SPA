@@ -23,7 +23,7 @@ function AddProjectForm({ newTitle, setNewTitle, newDescription, setNewDescripti
         <button type="submit">Add</button>
       </form>
     </section>
-  );
+  )
 }
 
 export default AddProjectForm;
